@@ -1,0 +1,31 @@
+{
+ "frameW": 254,
+ "frameH": 184,
+ "cols": 11,
+ "anchor": [
+  127,
+  164
+ ],
+ "heightPx": 207.0,
+ "heightM": 1.85,
+ "anims": {
+  "roof_slide": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "gemini_slide2_9rquup_16-26_sheet.png"
+}

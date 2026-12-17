@@ -1,0 +1,36 @@
+{
+ "frameW": 148,
+ "frameH": 260,
+ "cols": 6,
+ "anchor": [
+  74,
+  239
+ ],
+ "heightPx": 198.4,
+ "heightM": 1.8,
+ "anims": {
+  "carry": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "s_fan_d2_carry.png"
+}

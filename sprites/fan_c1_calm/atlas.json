@@ -1,0 +1,38 @@
+{
+ "frameW": 164,
+ "frameH": 268,
+ "cols": 6,
+ "anchor": [
+  82,
+  245
+ ],
+ "heightPx": 185.6,
+ "heightM": 1.8,
+ "anims": {
+  "calm": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "s_fan_c1_calm.png"
+}

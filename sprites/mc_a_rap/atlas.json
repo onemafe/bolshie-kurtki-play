@@ -1,0 +1,40 @@
+{
+ "frameW": 244,
+ "frameH": 276,
+ "cols": 6,
+ "anchor": [
+  122,
+  257
+ ],
+ "heightPx": 214.4,
+ "heightM": 1.8,
+ "anims": {
+  "rap": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "s_mc_a_rap.png"
+}

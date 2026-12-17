@@ -1,0 +1,47 @@
+{
+ "frameW": 364,
+ "frameH": 264,
+ "cols": 7,
+ "anchor": [
+  182,
+  182
+ ],
+ "heightPx": 307.0,
+ "heightM": 1.85,
+ "anims": {
+  "carry_after": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "after_carry_2-28_sheet.png"
+}

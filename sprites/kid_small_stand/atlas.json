@@ -1,0 +1,21 @@
+{
+ "frameW": 184,
+ "frameH": 364,
+ "cols": 1,
+ "anchor": [
+  92,
+  341
+ ],
+ "heightPx": 294.0,
+ "heightM": 1.25,
+ "anims": {
+  "stand": {
+   "frames": [
+    0
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "kR.png"
+}

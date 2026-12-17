@@ -1,0 +1,27 @@
+{
+ "frameW": 474,
+ "frameH": 414,
+ "cols": 4,
+ "anchor": [
+  237,
+  389
+ ],
+ "heightPx": 364.0,
+ "heightM": 1.3,
+ "source": "windows_sheet.png",
+ "names": {
+  "main_closed": 0,
+  "main_open": 1,
+  "vent": 2,
+  "tv": 3,
+  "passer": 4,
+  "smoker": 5,
+  "smoker_closed": 6,
+  "cat": 7,
+  "frost": 8,
+  "bulb": 9,
+  "dark_a": 10,
+  "dark_b": 11,
+  "dark_c": 12
+ }
+}

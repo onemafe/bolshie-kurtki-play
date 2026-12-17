@@ -1,0 +1,40 @@
+{
+ "frameW": 274,
+ "frameH": 364,
+ "cols": 17,
+ "anchor": [
+  137,
+  297
+ ],
+ "heightPx": 189.0,
+ "heightM": 0.78,
+ "anims": {
+  "walk_after": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "anchor": "ground",
+   "steps": 4
+  }
+ },
+ "stridePx": {
+  "walk_after": 214.0
+ },
+ "source": "after_dog_walk_8-24_sheet.png"
+}

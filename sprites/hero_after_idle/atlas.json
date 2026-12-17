@@ -1,0 +1,35 @@
+{
+ "frameW": 204,
+ "frameH": 364,
+ "cols": 15,
+ "anchor": [
+  102,
+  347
+ ],
+ "heightPx": 307.0,
+ "heightM": 1.85,
+ "anims": {
+  "idle_after": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "after_idle_swing_sheet.png"
+}

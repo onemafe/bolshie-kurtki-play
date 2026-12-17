@@ -1,0 +1,37 @@
+{
+ "frameW": 170,
+ "frameH": 260,
+ "cols": 6,
+ "anchor": [
+  85,
+  235
+ ],
+ "heightPx": 162.4,
+ "heightM": 1.8,
+ "anims": {
+  "hype": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "s_fan_b3_hype.png"
+}

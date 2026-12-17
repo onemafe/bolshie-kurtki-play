@@ -1,0 +1,38 @@
+{
+ "frameW": 255,
+ "frameH": 369,
+ "cols": 14,
+ "anchor": [
+  126,
+  345
+ ],
+ "heightPx": 318.0,
+ "heightM": 1.85,
+ "anims": {
+  "walk_after": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "anchor": "torso",
+   "steps": 2,
+   "pace": 1.5
+  }
+ },
+ "stridePx": {
+  "walk_after": 137.3
+ },
+ "source": "after_walk_9-22_sheet.png"
+}

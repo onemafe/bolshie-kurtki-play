@@ -1,0 +1,34 @@
+{
+ "frameW": 200,
+ "frameH": 294,
+ "cols": 6,
+ "anchor": [
+  100,
+  257
+ ],
+ "heightPx": 190.0,
+ "heightM": 1.8,
+ "anims": {
+  "bear": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "d_bear.png"
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>BOLSHIE KURTKI — прототип</title>
+    <script type="module" crossorigin src="./assets/index-CdpeqoNb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Y-gdCJPO.css">
+  </head>
+  <body>
+    <div id="hud"></div>
+    <div id="counter" style="display:none"></div>
+    <div id="hint">держи палец — идёт · свайп, как показывает рука · или стрелки на клавиатуре · Space пауза · M звук · G панель · C режим планеты · [ ] ±5 с</div>
+    <button id="mute" type="button" tabindex="-1">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" />
+        <path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" />
+        <path class="off" d="M16 9.5l5 5M21 9.5l-5 5" />
+      </svg>
+    </button>
+    <div id="start">
+      BOLSHIE KURTKI
+      <div class="modes">
+        <button data-mode="game">играть</button>
+      </div>
+      <div class="ctl">
+        <button data-ctl="hold">держать</button>
+        <button data-ctl="auto">сам идёт</button>
+        <button data-ctl="stick">стик</button>
+      </div>
+      <small>со звуком</small>
+    </div>
+  </body>
+</html>

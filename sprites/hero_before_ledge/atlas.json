@@ -1,0 +1,41 @@
+{
+ "frameW": 220,
+ "frameH": 430,
+ "cols": 6,
+ "anchor": [
+  106,
+  390
+ ],
+ "heightPx": 335.0,
+ "heightM": 1.85,
+ "anims": {
+  "shimmy": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "anchor": "torso"
+  },
+  "rope": {
+   "frames": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "anchor": "torso",
+   "steps": 2
+  }
+ },
+ "stridePx": {
+  "shimmy": 132.0,
+  "rope": 108.0
+ },
+ "source": "sprites_shimmy_rope_01.jpeg"
+}

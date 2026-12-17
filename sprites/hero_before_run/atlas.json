@@ -1,0 +1,40 @@
+{
+ "frameW": 168,
+ "frameH": 247,
+ "cols": 16,
+ "anchor": [
+  84,
+  228
+ ],
+ "heightPx": 207.0,
+ "heightM": 1.85,
+ "anims": {
+  "run": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "anchor": "ground",
+   "steps": 4
+  }
+ },
+ "stridePx": {
+  "run": 186.9
+ },
+ "source": "gemini_run_zcfo3n_11-26_sheet.png",
+ "note": "the run (the ice slide's run-up): GIF Gemini_Generated_Gif_zcfo3n... frames 11-26 (two cycles, frame 27 = 11), in place; four steps a row, stridePx set by hand for 1.4 m a step; scale from the keyframe (1.85 m = 207 px)"
+}

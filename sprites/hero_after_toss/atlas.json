@@ -1,0 +1,42 @@
+{
+ "frameW": 364,
+ "frameH": 307,
+ "cols": 6,
+ "anchor": [
+  182,
+  226
+ ],
+ "heightPx": 307.0,
+ "heightM": 1.85,
+ "anims": {
+  "toss_after": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "after_toss_4-25_sheet.png"
+}

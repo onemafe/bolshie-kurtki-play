@@ -1,0 +1,39 @@
+{
+ "frameW": 221,
+ "frameH": 423,
+ "cols": 6,
+ "anchor": [
+  105,
+  400
+ ],
+ "heightPx": 357.0,
+ "heightM": 1.85,
+ "anims": {
+  "idle": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "anchor": "torso"
+  },
+  "walk_old": {
+   "frames": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "anchor": "torso"
+  }
+ },
+ "stridePx": {
+  "walk_old": 172.0
+ },
+ "source": "sprites_idle_walk_01.jpeg"
+}

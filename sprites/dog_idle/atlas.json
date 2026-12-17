@@ -1,0 +1,30 @@
+{
+ "frameW": 253,
+ "frameH": 241,
+ "cols": 10,
+ "anchor": [
+  127,
+  221
+ ],
+ "heightPx": 189.0,
+ "heightM": 0.78,
+ "anims": {
+  "idle": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "gemini_dog_idle_avxiwb_19-28_sheet.png"
+}

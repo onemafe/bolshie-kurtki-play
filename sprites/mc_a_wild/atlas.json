@@ -1,0 +1,40 @@
+{
+ "frameW": 244,
+ "frameH": 280,
+ "cols": 6,
+ "anchor": [
+  122,
+  259
+ ],
+ "heightPx": 219.2,
+ "heightM": 1.8,
+ "anims": {
+  "wild": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "s_mc_a_wild.png"
+}

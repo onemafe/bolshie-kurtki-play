@@ -1,0 +1,39 @@
+{
+ "frameW": 212,
+ "frameH": 606,
+ "cols": 6,
+ "anchor": [
+  106,
+  386
+ ],
+ "heightPx": 249.0,
+ "heightM": 1.85,
+ "anims": {
+  "ladder_back_old": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "anchor": "ladder",
+   "rungPx": 54.8
+  },
+  "ladder_out_old": {
+   "frames": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "anchor": "edge",
+   "rungPx": 55.5
+  }
+ },
+ "stridePx": {},
+ "source": "sprites_ladder_back_02.jpeg"
+}

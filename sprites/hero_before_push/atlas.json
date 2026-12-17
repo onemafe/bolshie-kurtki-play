@@ -1,0 +1,47 @@
+{
+ "frameW": 328,
+ "frameH": 588,
+ "cols": 6,
+ "anchor": [
+  158,
+  398
+ ],
+ "heightPx": 328.0,
+ "heightM": 1.85,
+ "anims": {
+  "push": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "anchor": "block"
+  },
+  "climb": {
+   "frames": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "anchor": "block",
+   "lift": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "stridePx": {
+  "push": 136.0
+ },
+ "source": "sprites_push_climb_01.jpeg"
+}

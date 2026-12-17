@@ -1,0 +1,41 @@
+{
+ "frameW": 212,
+ "frameH": 280,
+ "cols": 6,
+ "anchor": [
+  106,
+  257
+ ],
+ "heightPx": 173.6,
+ "heightM": 1.8,
+ "anims": {
+  "walk": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {
+  "walk": 91.0
+ },
+ "source": "s_fan_g1_walk.png"
+}

@@ -1,0 +1,35 @@
+{
+ "frameW": 326,
+ "frameH": 312,
+ "cols": 15,
+ "anchor": [
+  163,
+  296
+ ],
+ "heightPx": 290.0,
+ "heightM": 1.85,
+ "anims": {
+  "idle": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "anchor": "ground"
+  }
+ },
+ "stridePx": {},
+ "source": "gemini_idle_gdmzoe_calm_sheet.png"
+}
